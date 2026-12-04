@@ -1,0 +1,239 @@
+/* Dejo el menú a la izquierda y la tabla ocupa el resto. */
+.dashboard-layout {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  min-height: 100vh;
+  background: #f2f5fa;
+  color: #233650;
+}
+.dashboard-menu {
+  background: #193659;
+  color: #fff;
+  padding: 32px 22px 24px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.dashboard-marca {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+  text-decoration: none;
+  font-size: 23px;
+  font-weight: 750;
+}
+.dashboard-marca small {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  color: #c4d6ef;
+  margin-top: 2px;
+}
+.dashboard-logo {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: #d9e9ff;
+  color: #193659;
+}
+.dashboard-menu-etiqueta {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #b9cbe2;
+  margin: 48px 12px 14px;
+}
+.dashboard-navegacion {
+  display: grid;
+  gap: 8px;
+}
+.dashboard-navegacion a {
+  padding: 13px 16px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #e1ebf8;
+}
+.dashboard-navegacion a:hover {
+  background: #23476f;
+  color: #fff;
+}
+.dashboard-navegacion a.active {
+  background: #d9e9ff;
+  color: #17385e;
+  font-weight: 650;
+}
+.dashboard-menu-pie {
+  margin-top: auto;
+  padding-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.dashboard-avatar {
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  background: #355f8a;
+  flex-shrink: 0;
+}
+.dashboard-menu-usuario {
+  min-width: 0;
+  flex: 1;
+}
+.dashboard-menu-usuario strong {
+  display: block;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+.dashboard-menu-usuario small {
+  display: block;
+  color: #c4d6ef;
+  font-size: 11px;
+}
+.dashboard-cuerpo {
+  min-width: 0;
+}
+.dashboard-cabecera {
+  min-height: 80px;
+  background: white;
+  border-bottom: 1px solid #dce4f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 40px;
+  font-size: 14px;
+}
+.dashboard-contenido {
+  max-width: 1200px;
+  margin: auto;
+  padding: 42px 40px;
+  overflow-wrap: anywhere;
+}
+.dashboard-sobretitulo {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #526782;
+}
+.dashboard-contenido h1 {
+  font-size: clamp(26px, 3vw, 36px);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.dashboard-bienvenida {
+  background: #233f65;
+  color: white;
+  padding: 36px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.dashboard-bienvenida h2 {
+  font-size: 30px;
+  font-weight: 650;
+}
+.dashboard-bienvenida p {
+  max-width: 520px;
+  color: #e7effa;
+  line-height: 1.7;
+}
+.dashboard-tarjeta {
+  background: white;
+  border: 1px solid #dce4f0;
+  border-radius: 14px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  color: #233650;
+  text-decoration: none;
+  max-width: 480px;
+}
+.dashboard-tarjeta:hover {
+  border-color: #42668f;
+  box-shadow: 0 5px 18px #1936590a;
+}
+.dashboard-tarjeta small {
+  display: block;
+  color: #526782;
+  margin-top: 5px;
+}
+.dashboard-tarjeta-icono {
+  background: #e5effd;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-weight: 700;
+}
+.dashboard-perfil {
+  background: white;
+  padding: 32px;
+  border: 1px solid #dce4f0;
+  border-radius: 16px;
+  max-width: 720px;
+}
+.dashboard-perfil dt {
+  font-size: 13px;
+  color: #526782;
+  font-weight: 500;
+}
+.dashboard-perfil dd {
+  margin: 5px 0 24px;
+}
+.dashboard-perfil dd:last-child {
+  margin-bottom: 0;
+}
+/* En el celular pongo el menú arriba del contenido. */
+@media (max-width: 767px) {
+  .dashboard-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .dashboard-menu {
+    min-height: auto;
+    padding: 20px;
+  }
+  .dashboard-menu-etiqueta {
+    margin-top: 24px;
+  }
+  .dashboard-navegacion {
+    grid-template-columns: 1fr 1fr;
+  }
+  .dashboard-menu-pie {
+    padding-top: 24px;
+  }
+  .dashboard-cabecera {
+    padding: 20px;
+  }
+  .dashboard-contenido {
+    padding: 28px 20px;
+  }
+  .dashboard-bienvenida {
+    padding: 24px;
+  }
+}
+
+.usuarios-barra {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin: 16px 0 24px;
+}
+
+.usuarios-busqueda {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.usuarios-busqueda input {
+  width: 9rem;
+}
